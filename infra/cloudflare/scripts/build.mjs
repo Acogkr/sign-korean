@@ -1,0 +1,15 @@
+import {execFileSync} from 'node:child_process';
+import {readFileSync,writeFileSync,mkdirSync} from 'node:fs';
+import {createHash} from 'node:crypto';
+import {fileURLToPath} from 'node:url';
+import path from 'node:path';
+import {build} from 'esbuild';
+const here=fileURLToPath(new URL('..',import.meta.url)),root=path.resolve(here,'../..');
+const env={...process.env};delete env.VITE_QA_ENABLED;delete env.EXPO_PUBLIC_QA_ENABLED;delete env.EXPO_PUBLIC_LOCAL_PREVIEW;
+execFileSync('node',['scripts/check-public-content.cjs'],{cwd:root,env,stdio:'inherit'});
+execFileSync('npm',['run','build','--workspace','@sign-korean/business-web'],{cwd:root,env,stdio:'inherit'});
+const out=path.join(root,'work/workers-build');mkdirSync(out,{recursive:true});
+await build({entryPoints:[path.join(here,'src/index.ts')],outfile:path.join(out,'worker.mjs'),bundle:true,format:'esm',platform:'browser',target:'es2022',minify:true});
+const worker=readFileSync(path.join(out,'worker.mjs'));
+writeFileSync(path.join(here,'build-manifest.json'),JSON.stringify({builtAt:new Date().toISOString(),runtime:'workers',workerSha256:createHash('sha256').update(worker).digest('hex'),qaEnabled:false},null,2)+'\n');
+console.log('Workers bundle ready. Docker, Java and external PostgreSQL are not required.');

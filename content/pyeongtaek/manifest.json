@@ -1,0 +1,94 @@
+{
+  "version": 2,
+  "sources": [
+    {
+      "key": "buddumak",
+      "title": "New Buddumak Offers a Variety of Chicken Dishes in Songtan",
+      "sourcePage": "https://pyeongtaekinsight.blogspot.com/2026/09/new-buddumak-offers-variety-of-chicken.html",
+      "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhP2jalqMxG20B1Ro7vpmT0r3VmTcPIhmf6Mp9CekeikJjXGqq7EORagjzw801W0u3LSdOPUY3B3aqObYZCtzbACJInAGCKWJ594-tJI6WTuOWoeFsblxSu0BUi7Xwr-qWubAEyHmmNjIFCUZxU1Pb_3lM3hSo_OKn6DerooYvPo2p5q8npTCiscRMkOtrx/s1600/1.jpg",
+      "author": "Pyeongtaek Insight / PIEF",
+      "license": "All rights reserved; commercial reuse permission not confirmed",
+      "licenseUrl": "https://pyeongtaekinsight.blogspot.com/2026/09/new-buddumak-offers-variety-of-chicken.html",
+      "captured": null,
+      "published": "2026-09-30",
+      "original": "originals/buddumak-published-2026-09-30.jpg",
+      "sha256": "b35bb5b5f68b9c6fd7db31e40fc27769193a556113b73dbecff4122e5f214a06",
+      "location": "Pyeongtaek, South Korea",
+      "checkedOn": "2026-10-29",
+      "rightsStatus": "permission-required",
+      "commercialUseApproved": false
+    },
+    {
+      "key": "seoul-myeonok",
+      "title": "Discover Seoul Myeonok: A Retro Gem with 60 Years of Naengmyeon Tradition",
+      "sourcePage": "https://pyeongtaekinsight.blogspot.com/2025/07/discover-seoul-myeonok-retro-gem-with.html",
+      "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEirK9INkI7c3Iixunx4s-9VhuXBNYNDvbLoUJbzjFWZ9FpF-WPSCV19RhKSxwcgoU_sGly4bi8OMo8P3Pz32absYLEQfYI7vVKfrOZZNJLShBp6z5kRIkJIHwotFqqxJaF9qFtPyaoQZBrHH-gzKMLU_ssQfGQUtHCEMrM1TKpFtNFziyfaEA0Ym9Hf3x6E/s16000/1.png",
+      "author": "Pyeongtaek Insight / PIEF",
+      "license": "All rights reserved; commercial reuse permission not confirmed",
+      "licenseUrl": "https://pyeongtaekinsight.blogspot.com/2025/07/discover-seoul-myeonok-retro-gem-with.html",
+      "captured": null,
+      "published": "2025-07-08",
+      "original": "originals/seoul-myeonok-published-2025-07-08.jpg",
+      "sha256": "fd1f76f5339fe9cb49e70e2731612d0fc54908373c5b9f232027059ce6cee077",
+      "location": "Pyeongtaek, South Korea",
+      "checkedOn": "2026-10-29",
+      "rightsStatus": "permission-required",
+      "commercialUseApproved": false
+    },
+    {
+      "key": "charcoal-hill",
+      "title": "Charcoal Hill Army Stew: A Beloved Local Favorite",
+      "sourcePage": "https://pyeongtaekinsight.blogspot.com/2025/06/charcoal-hill-army-stew-beloved-local.html",
+      "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiTOaL5Wn1d9beS2TM2S1khtOmmxGwDpQ4CfoxNmO7mgzAPO3ESCr2qGur4H7HT-8Zv8ve3XMLydkGExuJEzgKt3eV2ORaDm8V_2MPbwqtxPWJjz2lZBX8Tj8-I7tfNrPHZFIU0nAGqUqHbf_NKKfEVfKOPZ08ccciM84pwMe_hfMfo6pHWkzu_8YGzrSQq/s16000/1.png",
+      "author": "Pyeongtaek Insight / PIEF",
+      "license": "All rights reserved; commercial reuse permission not confirmed",
+      "licenseUrl": "https://pyeongtaekinsight.blogspot.com/2025/06/charcoal-hill-army-stew-beloved-local.html",
+      "captured": null,
+      "published": "2025-06-10",
+      "original": "originals/charcoal-hill-published-2025-06-10.jpg",
+      "sha256": "0b5c20abd80ae88935686ef8ad5675d21c9eaf98b2ce59fdb53dd18f62f7a876",
+      "location": "Pyeongtaek, South Korea",
+      "checkedOn": "2026-10-29",
+      "rightsStatus": "permission-required",
+      "commercialUseApproved": false
+    }
+  ],
+  "photos": [
+    {
+      "key": "buddumak",
+      "source": "buddumak",
+      "box": [
+        0,
+        0,
+        1600,
+        1067
+      ]
+    },
+    {
+      "key": "seoul-myeonok",
+      "source": "seoul-myeonok",
+      "box": [
+        0,
+        0,
+        1080,
+        1400
+      ]
+    },
+    {
+      "key": "charcoal-hill",
+      "source": "charcoal-hill",
+      "box": [
+        0,
+        0,
+        1066,
+        626
+      ]
+    }
+  ],
+  "notes": [
+    "Real readable storefront photos from 2025/2026 primary-source local reports.",
+    "Publication date is not capture date; current operation has not been independently verified.",
+    "Private development preview only. Commercial distribution requires written image permissions or replacement with cleared assets.",
+    "All 2005 cards are retired. Old study history is retained without assigning it to new cards."
+  ]
+}

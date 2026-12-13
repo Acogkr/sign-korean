@@ -1,0 +1,28 @@
+{
+  "name": "sign-korean-cloudflare",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "node --test test/workers.test.mjs",
+    "build": "node scripts/build.mjs",
+    "preflight": "node scripts/preflight.mjs",
+    "deploy": "npm run build && npm run typecheck && npm test && npm run preflight && wrangler deploy --config wrangler.production.local.json",
+    "tail": "wrangler tail --config wrangler.production.local.json",
+    "dry-run": "wrangler deploy --dry-run --config wrangler.production.local.json",
+    "dev": "wrangler dev --local --config wrangler.development.json --ip 127.0.0.1 --port 8812",
+    "db:local": "wrangler d1 migrations apply sign-korean --local --config wrangler.development.json -y",
+    "db:remote": "wrangler d1 migrations apply sign-korean --remote --config wrangler.production.local.json"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "5.20261030.1",
+    "esbuild": "0.28.2",
+    "miniflare": "5.20261207.1",
+    "sharp": "0.35.5",
+    "typescript": "~5.9.2",
+    "wrangler": "4.172.1"
+  },
+  "dependencies": {
+    "jose": "6.2.14"
+  }
+}

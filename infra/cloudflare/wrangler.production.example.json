@@ -1,0 +1,46 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "sign-korean",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-10-30",
+  "workers_dev": true,
+  "preview_urls": false,
+  "assets": {
+    "directory": "../../apps/business-web/dist",
+    "binding": "ASSETS",
+    "run_worker_first": true,
+    "not_found_handling": "single-page-application"
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "sign-korean",
+      "database_id": "REPLACE_WITH_YOUR_D1_DATABASE_ID",
+      "migrations_dir": "migrations"
+    }
+  ],
+  "r2_buckets": [
+    {
+      "binding": "MEDIA",
+      "bucket_name": "sign-korean-media"
+    }
+  ],
+  "triggers": {
+    "crons": [
+      "17 * * * *"
+    ]
+  },
+  "observability": {
+    "enabled": true,
+    "head_sampling_rate": 0.01
+  },
+  "vars": {
+    "SIGN_MODE": "production",
+    "SIGN_ALLOWED_ORIGINS": "https://your-worker.example.com",
+    "SIGN_GOOGLE_CLIENT_IDS": "",
+    "SIGN_GOOGLE_ANDROID_CLIENT_IDS": "",
+    "SIGN_MEDIA_MAX_BYTES": "268435456",
+    "SIGN_MEDIA_MONTHLY_READS": "100000",
+    "SIGN_MEDIA_MONTHLY_WRITES": "5000"
+  }
+}

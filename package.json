@@ -1,0 +1,40 @@
+{
+  "name": "sign-korean-platform",
+  "private": true,
+  "version": "0.4.0",
+  "workspaces": [
+    "apps/*"
+  ],
+  "scripts": {
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "web": "npm run dev --workspace @sign-korean/business-web",
+    "mobile": "npm run start --workspace @sign-korean/mobile",
+    "test": "node --test tests/*.test.mjs",
+    "postinstall": "node scripts/patch-rn-build.cjs && node scripts/patch-deepmerge.cjs",
+    "test:current": "node --test tests/domain-v0.4.test.mjs tests/native-reliability.test.mjs tests/remediation.test.mjs tests/product-readiness.test.mjs tests/learning-growth.test.mjs",
+    "api": "npm --prefix infra/cloudflare run dev",
+    "test:api": "npm --prefix infra/cloudflare test",
+    "deploy:cloudflare": "npm --prefix infra/cloudflare run deploy",
+    "dev": "python3 scripts/start-preview.py",
+    "build": "npm --prefix infra/cloudflare run build",
+    "build:web:preview": "node scripts/build-web-preview.mjs",
+    "security:check": "node scripts/public-check.mjs",
+    "check": "npm run security:check && npm test && npm run typecheck && npm --prefix infra/cloudflare run typecheck && npm run test:api && npm run build"
+  },
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "overrides": {
+    "zod": "4.6.7",
+    "@sign-korean/mobile": {
+      "zod": "4.6.7"
+    },
+    "expo": {
+      "zod": "4.6.7"
+    }
+  },
+  "devDependencies": {
+    "react-native-web": "0.21.2",
+    "zod": "4.6.7"
+  }
+}

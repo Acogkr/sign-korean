@@ -1,0 +1,92 @@
+{
+  "version": 1,
+  "sources": [
+    {
+      "key": "daytime",
+      "title": "File:Songtandaytime.jpg",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Songtandaytime.jpg",
+      "author": "Isaac Crumm",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:Songtandaytime.jpg#Licensing",
+      "captured": "2005-09-29",
+      "original": "originals/songtan-daytime.jpg",
+      "sha256": "650eb7ff6081c25042729c64839de2d185f6814f8578d4283b8e9376ddaefcf6",
+      "location": "Songtan, Pyeongtaek, South Korea",
+      "checkedOn": "2026-10-29"
+    },
+    {
+      "key": "alley",
+      "title": "File:SongtanAragonAlley.jpg",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:SongtanAragonAlley.jpg",
+      "author": "Isaac Crumm",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:SongtanAragonAlley.jpg#Licensing",
+      "captured": "2005-10-04",
+      "original": "originals/songtan-aragon-alley.jpg",
+      "sha256": "b1f47c5e4a6c1a97ad2e95c2fdce14b582da3c4a45f27325881f7c554d44f182",
+      "location": "Songtan, Pyeongtaek, South Korea",
+      "checkedOn": "2026-10-29"
+    },
+    {
+      "key": "sinjang",
+      "title": "File:SongtanSinjang.jpg",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:SongtanSinjang.jpg",
+      "author": "Isaac Crumm",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:SongtanSinjang.jpg#Licensing",
+      "captured": "2005-09-29",
+      "original": "originals/songtan-sinjang.jpg",
+      "sha256": "7d1c489fdc2c1b68f736b70eb75a44b3baa0de26557266a672e5558150130c4e",
+      "location": "Songtan, Pyeongtaek, South Korea",
+      "checkedOn": "2026-10-29"
+    }
+  ],
+  "photos": [
+    {
+      "key": "icecream",
+      "source": "daytime",
+      "box": [
+        960,
+        130,
+        1600,
+        1200
+      ]
+    },
+    {
+      "key": "supermarket",
+      "source": "alley",
+      "box": [
+        700,
+        0,
+        1375,
+        1200
+      ]
+    },
+    {
+      "key": "fruit",
+      "source": "sinjang",
+      "box": [
+        400,
+        0,
+        1075,
+        1200
+      ]
+    },
+    {
+      "key": "tourism",
+      "source": "sinjang",
+      "box": [
+        0,
+        0,
+        675,
+        1200
+      ]
+    }
+  ],
+  "notes": [
+    "Real photographic source material, not generated or reconstructed sign images.",
+    "Archive photos from 2005; current operation, address and restaurant quality are not verified.",
+    "Three readable full-sign cards are active. The partially obscured hotel sign is excluded from reading practice.",
+    "Advertising participation or endorsement is not implied by these archive photographs."
+  ]
+}
